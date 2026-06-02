@@ -48,6 +48,10 @@
 - Cancer Prediction
 - Spam Message Detection
 - Portfolio Website
+- AI-Resume-Screening-System
+- health_compass
+
+
 
 ---
 
