@@ -18,6 +18,7 @@
 ![CSS](https://img.shields.io/badge/CSS-blue?style=for-the-badge)
 ![JavaScript](https://img.shields.io/badge/JavaScript-yellow?style=for-the-badge)
 ![MySQL](https://img.shields.io/badge/MySQL-blue?style=for-the-badge)
+![git&github](https://img.shields.io/badge/git&github?style=for-the-badge)
 
 ---
 
