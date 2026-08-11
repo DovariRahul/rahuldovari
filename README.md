@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E9EF7,100:6E44FF&height=200&section=header&text=Dovari%20Rahul&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI/ML%20Engineer%20%7C%20Full-Stack%20Developer&descAlignY=58&descSize=18" width="100%"/>
 
 <p>
-  <a href="https://www.linkedin.com/in/rahul-dovari/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
+  <a href="[https://www.linkedin.com/in/rahul-dovari/](https://www.linkedin.com/in/rahuldovari/)"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
   <a href="mailto:rahuldovari62@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white"></a>
   <a href="https://github.com/DovariRahul"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"></a>
   <img src="https://komarev.com/ghpvc/?username=DovariRahul&style=flat-square&color=2E9EF7&label=Profile+Views">
